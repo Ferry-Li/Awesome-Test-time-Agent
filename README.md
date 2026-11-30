@@ -7,7 +7,7 @@
 > [!NOTE]
 > **Survey paper** · [PDF](main.pdf)
 >
-> *A Survey of LLM Agents for Test-Time Improvements*
+> *A Survey of LLM Agents with Test-Time Improvements*
 
 ---
 
@@ -15,9 +15,11 @@
 
 ### ✨ Overview
 
-When a test fails, a coding agent can use the result to revise its patch. It can also keep a record of the failure for future tasks. The time and compute left for the repair matter when deciding whether to run another test. The reading list covers these three decisions under **decision-time improvement**, **experience-based adaptation**, and **adaptive resource allocation**.
+This reading list groups methods by what they do while an LLM agent is working on a task. A web agent choosing between two listings illustrates the three roles. It can inspect another page before choosing (**decision-time improvement**), reuse a search strategy learned on an earlier visit (**experience-based adaptation**), or decide whether another page is worth the time it would take to inspect (**adaptive resource allocation**).
 
-Browse **191 papers and surveys** by topic. The [evidence register](evidence_matrix.csv) covers 190 of them. The list also includes a survey of autonomous agents cited in the introduction. Paper links lead to the published version where available, or to the arXiv revision checked for this update. The register records the version and location used to extract each result. [Survey map](assets/survey-overview.png)
+The [survey](main.pdf) cites **114 references**. This broader reading list contains **191 papers and surveys**. The [evidence register](evidence_matrix.csv) covers 190 entries and records where each result was reported, what feedback the agent received, and which budgets and evaluation conditions the study specified.
+
+![Figure 1. Agent execution, the three roles of test-time improvement, and their evaluation protocols.](assets/survey-overview.png)
 
 > [!IMPORTANT]
 > **Suggest a paper or a correction**
@@ -60,7 +62,7 @@ Browse **191 papers and surveys** by topic. The [evidence register](evidence_mat
 
 ### 🧭 Decision-time improvement
 
-How can an agent choose a better action with the evidence it can obtain now? Chapter 3 compares four ways of working on the current decision.
+Section 3 covers candidate evaluation and selection, revision with feedback, trajectory search, and model-based lookahead.
 
 <a name="selection"></a>
 
@@ -147,7 +149,7 @@ How can an agent choose a better action with the evidence it can obtain now? Cha
 
 ### 🧠 Experience-based adaptation
 
-Experience matters beyond the current attempt when it changes a later decision. Chapter 4 follows that change through memory, skills, models, and update rules.
+Experience matters beyond the current attempt when it changes a later decision. Section 4 follows that change through memory, skills, models, and update rules.
 
 <a name="memory"></a>
 
@@ -225,7 +227,7 @@ Experience matters beyond the current attempt when it changes a later decision. 
 
 ### 🎛️ Adaptive resource allocation
 
-Chapter 5 examines when an agent spends another unit of computation or interaction, which component receives it, and when the agent stops.
+Section 5 examines when an agent spends another unit of computation or interaction, which component receives it, and when the agent stops.
 
 <a name="timing"></a>
 
@@ -280,7 +282,7 @@ Chapter 5 examines when an agent spends another unit of computation or interacti
 
 ### 📏 Evaluation protocols
 
-Chapter 6 distinguishes the evidence needed to attribute a gain to selection, adaptation, transfer, or continued learning.
+Section 6 asks whether a gain comes from selecting a better candidate, searching more widely, or reusing experience. It compares these gains within one execution, across retries on the same task, on new tasks, and over a stream of tasks.
 
 | Protocol | Comparison | Example |
 | --- | --- | --- |
