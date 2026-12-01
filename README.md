@@ -7,7 +7,7 @@
 > [!NOTE]
 > **Survey paper** · [PDF](main.pdf)
 >
-> *A Survey of LLM Agents with Test-Time Improvements*
+> *A Survey of LM Agents with Test-Time Improvements*
 
 ---
 
