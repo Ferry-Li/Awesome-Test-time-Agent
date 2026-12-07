@@ -1,0 +1,37 @@
+name: Author review / 作者核对
+description: Confirm or correct the description of your paper. 确认或修订清单中对您论文的描述。
+title: "[Author review] "
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper link / 论文链接
+      description: A DOI, arXiv link, or proceedings page. 可填写 DOI、arXiv 或会议论文链接。
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Your name on the paper / 您在论文中的署名
+      description: You may add a public profile that connects your name to this paper. 也可附上列有这篇论文的个人主页。
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Wording you approve / 您认可的描述
+      description: Paste the current sentence or give a replacement. Include each language you checked. 请粘贴您认可的原句或替换文字。若核对了两种语言，请分别贴出。
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Evidence or official code (optional) / 证据或官方代码（选填）
+      description: Share the official code or project URL you would like us to list. For evidence corrections, give the field and source. 可粘贴希望展示的官方代码或项目仓库链接。如需更正证据登记表，请注明字段和原文出处。
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Public confirmation / 公开确认
+      options:
+        - label: I am an author of this paper and agree that the wording above may be marked as author-confirmed. 我是该论文的作者，同意将上述描述标为作者已确认。
+          required: true

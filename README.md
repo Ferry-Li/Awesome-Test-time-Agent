@@ -5,7 +5,7 @@
 [![Awesome](assets/awesome.svg)](https://awesome.re/) [![English](assets/english.svg)](README.md) [![简体中文](assets/chinese.svg)](README.zh-CN.md)
 
 > [!NOTE]
-> **Survey paper** · [PDF](main.pdf)
+> **Survey paper** · [Preprints.org](https://www.preprints.org/manuscript/202612.0426) · [BibTeX](survey.bib)
 >
 > *A Survey of LM Agents with Test-Time Improvements*
 
@@ -17,19 +17,32 @@
 
 This reading list groups methods by what they do while an LLM agent is working on a task. A web agent choosing between two listings illustrates the three roles. It can inspect another page before choosing (**decision-time improvement**), reuse a search strategy learned on an earlier visit (**experience-based adaptation**), or decide whether another page is worth the time it would take to inspect (**adaptive resource allocation**).
 
-The [survey](main.pdf) cites **114 references**. This broader reading list contains **191 papers and surveys**. The [evidence register](evidence_matrix.csv) covers 190 entries and records where each result was reported, what feedback the agent received, and which budgets and evaluation conditions the study specified.
+The [survey](https://www.preprints.org/manuscript/202612.0426) cites **114 references**. This broader reading list contains **191 papers and surveys**. The [evidence register](evidence_matrix.csv) covers 190 entries and records where each result was reported, what feedback the agent received, and which budgets and evaluation conditions the study specified.
 
 ![Figure 1. Agent execution, the three roles of test-time improvement, and their evaluation protocols.](assets/survey-overview.png)
 
 > [!IMPORTANT]
-> **Suggest a paper or a correction**
+> **Authors can confirm or correct their paper’s description**
 >
-> Open an issue or pull request with the paper link, its topic, and one sentence about the mechanism it studies. For a code entry, include the authors’ repository.
+> If your paper is listed, you can confirm its description or suggest a revision in English or Chinese. With your permission, we mark the wording you reviewed and link to the confirmation. You can also share an official code or project repository to display alongside your paper. [Review your entry](https://github.com/Ferry-Li/Awesome-Test-time-Agent/issues/new?template=author-review.yml)
+>
+> Anyone can suggest a paper or a correction in an issue or pull request. Include the paper link, its topic, and a sentence about the mechanism. For a code entry, include the authors’ repository. [Contribution guide](CONTRIBUTING.md)
+
+<a name="citation"></a>
+
+### Citing the survey
+
+If you use the survey or its evidence register in your research, please cite the preprint.
+
+Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, and Qingming Huang. *A Survey of LM Agents with Test-Time Improvements*. Preprints.org, 3 December 2026. [DOI 10.20944/preprints202612.0426.v1](https://doi.org/10.20944/preprints202612.0426.v1)
+
+In LaTeX, add the [BibTeX entry](survey.bib) to your bibliography and cite it with `\cite{li2026testtimeagents}`.
 
 ---
 
 ### 📚 Contents
 
+- [Citing the survey](#citation)
 - [🧭 Decision-time improvement](#decisions)
   - [Evaluation and selection (15)](#selection)
   - [Feedback-guided revision (9)](#revision)

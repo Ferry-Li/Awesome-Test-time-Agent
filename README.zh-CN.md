@@ -5,7 +5,7 @@
 [![Awesome](assets/awesome.svg)](https://awesome.re/) [![English](assets/english.svg)](README.md) [![简体中文](assets/chinese.svg)](README.zh-CN.md)
 
 > [!NOTE]
-> **综述论文** · [PDF](main.pdf)
+> **综述论文** · [Preprints.org 预印本](https://www.preprints.org/manuscript/202612.0426) · [BibTeX](survey.bib)
 >
 > *A Survey of LM Agents with Test-Time Improvements*
 
@@ -17,19 +17,32 @@
 
 这份清单按方法在智能体执行任务时所起的作用组织文献。以网页智能体挑选商品为例，它可以再打开一个页面，比较两个候选商品后再做选择（**决策时改进**），也可以沿用上次访问时学到的搜索策略（**基于经验的适应**）。是否值得花时间再看一页，则属于**自适应资源分配**。
 
-[综述正文](main.pdf)引用了 **114 篇文献**。这份扩展阅读清单共收录 **191 篇论文与综述**，其中 190 篇列入[证据登记表](evidence_matrix.csv)。表中注明实验结果的出处、智能体获得的反馈，以及研究报告的资源预算和评测条件。
+[综述正文](https://www.preprints.org/manuscript/202612.0426)引用了 **114 篇文献**。这份扩展阅读清单共收录 **191 篇论文与综述**，其中 190 篇列入[证据登记表](evidence_matrix.csv)。表中注明实验结果的出处、智能体获得的反馈，以及研究报告的资源预算和评测条件。
 
 ![图 1。智能体执行任务的过程、测试时改进的三类作用及其评测协议。](assets/survey-overview.png)
 
 > [!IMPORTANT]
-> **推荐论文或更正条目**
+> **请作者核对自己论文的条目描述**
 >
-> 欢迎通过 Issue 或 Pull Request 提交原论文链接、所属主题，以及一句机制说明。若补充代码，请附作者仓库。
+> 如果这里收录了您的论文，欢迎确认或修改条目描述，中英文均可。经您同意，我们会注明您核对过的语种，并附上确认记录。您也可以提供希望展示的官方代码或项目仓库，我们会把链接放在论文条目旁。[核对我的条目](https://github.com/Ferry-Li/Awesome-Test-time-Agent/issues/new?template=author-review.yml)
+>
+> 读者也可以通过 Issue 或 Pull Request 推荐论文或提出更正。请附上论文链接、所属主题和一句机制说明。若补充代码，请附作者仓库。[参与指南](CONTRIBUTING.md#zh)
+
+<a name="citation"></a>
+
+### 引用本综述
+
+如果您的研究使用了本综述或配套的证据登记表，欢迎引用这篇预印本。
+
+Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang. *A Survey of LM Agents with Test-Time Improvements*. Preprints.org，2026 年 12 月 3 日。[DOI 10.20944/preprints202612.0426.v1](https://doi.org/10.20944/preprints202612.0426.v1)
+
+使用 LaTeX 时，将 [BibTeX 条目](survey.bib)加入参考文献库，在正文中使用 `\cite{li2026testtimeagents}`。
 
 ---
 
 ### 📚 目录
 
+- [引用本综述](#citation)
 - [🧭 决策时改进](#decisions)
   - [评价与选择 (15)](#selection)
   - [反馈引导的修订 (9)](#revision)

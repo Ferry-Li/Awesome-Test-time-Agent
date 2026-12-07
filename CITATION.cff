@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use the survey or its evidence register, please cite the preprint below."
+type: dataset
+title: Awesome Agent Test-Time Improvement
+authors:
+  - name: Awesome Agent Test-Time Improvement contributors
+url: https://github.com/Ferry-Li/Awesome-Test-time-Agent
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: A Survey of LM Agents with Test-Time Improvements
+  authors:
+    - family-names: Li
+      given-names: Feiran
+    - family-names: Xu
+      given-names: Qianqian
+    - family-names: Bao
+      given-names: Shilong
+    - family-names: Yang
+      given-names: Zhiyong
+    - family-names: Cao
+      given-names: Xiaochun
+    - family-names: Huang
+      given-names: Qingming
+  year: 2026
+  month: 12
+  date-published: "2026-12-03"
+  notes: "Preprints.org, version 1"
+  doi: 10.20944/preprints202612.0426.v1
+  url: https://doi.org/10.20944/preprints202612.0426.v1
