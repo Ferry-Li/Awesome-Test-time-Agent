@@ -105,7 +105,7 @@ Section 3 covers candidate evaluation and selection, revision with feedback, tra
 
 | Title | Venue | Year | Description | Code |
 | :--- | :---: | :---: | :--- | :--- |
-| **[CURE: Critique-Driven Unified Reinforcement Learning for Test-Time Self-Improvement](https://aclanthology.org/2026.acl-long.1321/)** | ACL | 2026 | Uses critiques to improve reasoning and compares token use with latency. | — |
+| **[CURE: Critique-Driven Unified Reinforcement Learning for Test-Time Self-Improvement](https://aclanthology.org/2026.acl-long.1321/)** | ACL | 2026 | Uses critiques to improve reasoning and compares token use with latency. <br> The next attempt receives the original problem and a strategic hint, with the incorrect solution left out of the new prompt. | [GitHub](https://github.com/RUCBM/CURE) |
 | **[Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification](https://aclanthology.org/2026.findings-acl.1243/)** | Findings of ACL | 2026 | Uses rubric-level diagnoses to revise a research answer. | — |
 | **[GenPilot: A Multi-Agent System for Test-Time Prompt Optimization in Image Generation](https://aclanthology.org/2025.findings-emnlp.49/)** | Findings of EMNLP | 2025 | Revises image-generation prompts using errors observed in earlier outputs. | — |
 | **[Mapping Smarter, Not Harder: A Test-Time Reinforcement Learning Agent That Improve Without Labels or Model Updates](https://aclanthology.org/2025.emnlp-industry.75/)** | EMNLP (Industry Track) | 2025 | Searches for evidence about ambiguous schema fields before revising a mapping. | — |
@@ -260,7 +260,7 @@ Section 5 examines when an agent spends another unit of computation or interacti
 | :--- | :---: | :---: | :--- | :--- |
 | **[Agentic Test-Time Scaling for WebAgents](https://arxiv.org/abs/2602.12276v2)** | arXiv | 2026 | Uses disagreement among candidate actions to trigger extra arbitration. | — |
 | **[Efficient Test-Time Optimization for Multi-Agent Proof Autoformalization](https://arxiv.org/abs/2607.11307v1)** | arXiv | 2026 | Uses a rubric to decide which proof decompositions reach formal verification. | — |
-| **[Inference-Time Budget Control for LLM Search Agents](https://arxiv.org/abs/2605.05701v1)** | arXiv | 2026 | Tracks token and tool-call budgets when choosing whether to search further or commit. | — |
+| **[Inference-Time Budget Control for LLM Search Agents](https://arxiv.org/abs/2605.05701v1)** | arXiv | 2026 | Tracks token and tool-call budgets when choosing whether to search further or commit. [✓ Author-confirmed (EN)](#budget-control-confirmation) | — |
 | **[PaCoRe: Learning to Scale Test-Time Compute with Parallel Coordinated Reasoning](https://aclanthology.org/2026.acl-long.1253/)** | ACL | 2026 | Coordinates parallel reasoning trajectories through intermediate messages. | — |
 | **[Predicting and improving test-time scaling laws via reward tail-guided search](https://arxiv.org/abs/2602.01485v1)** | arXiv | 2026 | Uses the tail of the reward distribution to guide test-time search. | — |
 | **[rSIM: Incentivizing Reasoning Capabilities of LLMs via Reinforced Strategy Injection](https://aclanthology.org/2026.acl-long.2054/)** | ACL | 2026 | Trains models to incorporate reasoning strategies during inference. | — |
@@ -344,7 +344,7 @@ Section 6 asks whether a gain comes from selecting a better candidate, searching
 | **[Sensi: Learn One Thing at a Time -- Curriculum-Based Test-Time Learning for LLM Game Agents](https://arxiv.org/abs/2603.17683v1)** | arXiv | 2026 | Uses a curriculum to evaluate test-time learning in game agents. | — |
 | **[The Agent’s First Day: Benchmarking Learning, Exploration, and Scheduling in the Workplace Scenarios](https://aclanthology.org/2026.findings-acl.1505/)** | Findings of ACL | 2026 | Evaluates learning, exploration, and scheduling in workplace scenarios. | — |
 | **[TIDE: Trajectory-based Diagnostic Evaluation of Test-Time Improvement in LLM Agents](https://aclanthology.org/2026.emnlp-main.639/)** | EMNLP | 2026 | Tracks completion times, repeated failures, and working memory along trajectories. | — |
-| **[When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003v1)** | arXiv | 2026 | Examines when agents benefit from reusing earlier experience. | — |
+| **[When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003v1)** | arXiv | 2026 | Examines when agents benefit from reusing earlier experience. | [GitHub](https://github.com/qishenghu/ExpCL) |
 | **[Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory](https://arxiv.org/abs/2511.20857v2)** | arXiv | 2026 | Benchmarks test-time learning with memories that evolve across tasks. | — |
 | **[Minerva: A Programmable Memory Test Benchmark for Language Models](https://proceedings.mlr.press/v267/xia25c.html)** | ICML | 2025 | Tests memory operations individually and in combination. | — |
 
@@ -447,3 +447,11 @@ Broader perspectives on reasoning, reinforcement learning, and test-time scaling
 | **[A Comprehensive Survey on Learning from Rewards for Large Language Models: Reward Models and Learning Strategies](https://aclanthology.org/2025.findings-emnlp.970/)** | Findings of EMNLP | 2025 | Reviews reward models and strategies for learning from their judgments. | — |
 | **[A Survey of In-Context Reinforcement Learning](https://arxiv.org/abs/2502.07978v1)** | arXiv | 2025 | Reviews how policies learn from interactions supplied in context. | — |
 | **[A survey on large language model based autonomous agents](https://doi.org/10.1007/s11704-024-40231-1)** | Frontiers of Computer Science | 2024 | Reviews agent architectures, capability acquisition, and evaluation. | — |
+
+<a name="budget-control-confirmation"></a>
+
+### Author confirmation for Inference-Time Budget Control
+
+On 8 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
+
+> Tracks token and tool-call budgets when choosing whether to search further or commit.

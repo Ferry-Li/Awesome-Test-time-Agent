@@ -105,7 +105,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 
 | 论文 | 来源 | 年份 | 简介 | 代码 |
 | :--- | :---: | :---: | :--- | :--- |
-| **[CURE: Critique-Driven Unified Reinforcement Learning for Test-Time Self-Improvement](https://aclanthology.org/2026.acl-long.1321/)** | ACL | 2026 | 用批评反馈改进推理，并比较 token 消耗与延迟。 | — |
+| **[CURE: Critique-Driven Unified Reinforcement Learning for Test-Time Self-Improvement](https://aclanthology.org/2026.acl-long.1321/)** | ACL | 2026 | 用批评反馈改进推理，并比较 token 消耗与延迟。 <br> 模型重答时只收到原题和策略提示，提示词会省略上一次的错误解答。 | [GitHub](https://github.com/RUCBM/CURE) |
 | **[Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification](https://aclanthology.org/2026.findings-acl.1243/)** | Findings of ACL | 2026 | 依据分项评价指出的问题修订研究型回答。 | — |
 | **[GenPilot: A Multi-Agent System for Test-Time Prompt Optimization in Image Generation](https://aclanthology.org/2025.findings-emnlp.49/)** | Findings of EMNLP | 2025 | 依据此前生成结果中的错误修改图像提示词。 | — |
 | **[Mapping Smarter, Not Harder: A Test-Time Reinforcement Learning Agent That Improve Without Labels or Model Updates](https://aclanthology.org/2025.emnlp-industry.75/)** | EMNLP (Industry Track) | 2025 | 针对含义不清的字段补充检索，再修订映射。 | — |
@@ -260,7 +260,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 | :--- | :---: | :---: | :--- | :--- |
 | **[Agentic Test-Time Scaling for WebAgents](https://arxiv.org/abs/2602.12276v2)** | arXiv | 2026 | 候选动作出现分歧时触发额外评判。 | — |
 | **[Efficient Test-Time Optimization for Multi-Agent Proof Autoformalization](https://arxiv.org/abs/2607.11307v1)** | arXiv | 2026 | 用评价准则决定哪些证明分解进入形式验证。 | — |
-| **[Inference-Time Budget Control for LLM Search Agents](https://arxiv.org/abs/2605.05701v1)** | arXiv | 2026 | 在继续搜索或提交结果时，分别跟踪 token 和工具调用预算。 | — |
+| **[Inference-Time Budget Control for LLM Search Agents](https://arxiv.org/abs/2605.05701v1)** | arXiv | 2026 | 在继续搜索或提交结果时，分别跟踪 token 和工具调用预算。 [✓ 作者已确认（英文）](README.md#budget-control-confirmation) | — |
 | **[PaCoRe: Learning to Scale Test-Time Compute with Parallel Coordinated Reasoning](https://aclanthology.org/2026.acl-long.1253/)** | ACL | 2026 | 通过中间消息协调并行推理轨迹。 | — |
 | **[Predicting and improving test-time scaling laws via reward tail-guided search](https://arxiv.org/abs/2602.01485v1)** | arXiv | 2026 | 根据奖励分布的尾部指导测试时搜索。 | — |
 | **[rSIM: Incentivizing Reasoning Capabilities of LLMs via Reinforced Strategy Injection](https://aclanthology.org/2026.acl-long.2054/)** | ACL | 2026 | 训练模型在推理过程中使用给定策略。 | — |
@@ -344,7 +344,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 | **[Sensi: Learn One Thing at a Time -- Curriculum-Based Test-Time Learning for LLM Game Agents](https://arxiv.org/abs/2603.17683v1)** | arXiv | 2026 | 利用课程式任务评估游戏智能体的测试时学习。 | — |
 | **[The Agent’s First Day: Benchmarking Learning, Exploration, and Scheduling in the Workplace Scenarios](https://aclanthology.org/2026.findings-acl.1505/)** | Findings of ACL | 2026 | 在工作场景中评估学习、探索和任务调度。 | — |
 | **[TIDE: Trajectory-based Diagnostic Evaluation of Test-Time Improvement in LLM Agents](https://aclanthology.org/2026.emnlp-main.639/)** | EMNLP | 2026 | 沿轨迹分析完成时间、反复失败和工作记忆。 | — |
-| **[When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003v1)** | arXiv | 2026 | 研究智能体在何种条件下能从经验复用中受益。 | — |
+| **[When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003v1)** | arXiv | 2026 | 研究智能体在何种条件下能从经验复用中受益。 | [GitHub](https://github.com/qishenghu/ExpCL) |
 | **[Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory](https://arxiv.org/abs/2511.20857v2)** | arXiv | 2026 | 评估记忆跨任务更新时的测试时学习。 | — |
 | **[Minerva: A Programmable Memory Test Benchmark for Language Models](https://proceedings.mlr.press/v267/xia25c.html)** | ICML | 2025 | 分别测试单项记忆操作及其组合。 | — |
 
