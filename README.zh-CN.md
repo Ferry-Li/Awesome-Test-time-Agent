@@ -185,7 +185,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 
 | 论文 | 来源 | 年份 | 简介 | 代码 |
 | :--- | :---: | :---: | :--- | :--- |
-| **[Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://proceedings.mlr.press/v306/li26cv.html)** | ICML | 2026 | 根据以往动作的回报调整当前动作分布。 | [GitHub](https://github.com/liushiliushi/JitRL) [![Stars](https://img.shields.io/github/stars/liushiliushi/JitRL?style=social&label=Stars)](https://github.com/liushiliushi/JitRL/stargazers) |
+| **[Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://proceedings.mlr.press/v306/li26cv.html)** | ICML | 2026 | 用相似历史状态下的动作回报估计动作优势，并据此调整模型的输出 logits。 [✓ 作者已确认（英文）](README.md#jitrl-confirmation) | [GitHub](https://github.com/liushiliushi/JitRL) [![Stars](https://img.shields.io/github/stars/liushiliushi/JitRL?style=social&label=Stars)](https://github.com/liushiliushi/JitRL/stargazers) |
 | **[Memex(RL): Scaling Long-Horizon LLM Agents via Indexed Experience Memory](https://arxiv.org/abs/2603.04257v1)** | arXiv | 2026 | 为历史经验建立索引，以找回摘要省略的细节。 | — |
 | **[MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](https://arxiv.org/abs/2601.03192v2)** | arXiv | 2026 | 先匹配语义相关的记忆，再按估计效用选择。 | [GitHub](https://github.com/MemTensor/MemRL) [![Stars](https://img.shields.io/github/stars/MemTensor/MemRL?style=social&label=Stars)](https://github.com/MemTensor/MemRL/stargazers) |
 | **[Reward Is Enough: LLMs Are In-Context Reinforcement Learners](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7511dfe2e7a1fa45e093cc75389abc2-Abstract-Conference.html)** | ICLR | 2026 | 检验语言模型能否利用上下文奖励调整后续选择。 | — |

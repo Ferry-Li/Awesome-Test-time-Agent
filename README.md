@@ -185,7 +185,7 @@ Experience matters beyond the current attempt when it changes a later decision. 
 
 | Title | Venue | Year | Description | Code |
 | :--- | :---: | :---: | :--- | :--- |
-| **[Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://proceedings.mlr.press/v306/li26cv.html)** | ICML | 2026 | Uses returns from earlier actions to adjust the current action distribution. | [GitHub](https://github.com/liushiliushi/JitRL) [![Stars](https://img.shields.io/github/stars/liushiliushi/JitRL?style=social&label=Stars)](https://github.com/liushiliushi/JitRL/stargazers) |
+| **[Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://proceedings.mlr.press/v306/li26cv.html)** | ICML | 2026 | Uses returns from actions in similar past states to estimate action advantages and adjust the model’s output logits. [✓ Author-confirmed (EN)](#jitrl-confirmation) | [GitHub](https://github.com/liushiliushi/JitRL) [![Stars](https://img.shields.io/github/stars/liushiliushi/JitRL?style=social&label=Stars)](https://github.com/liushiliushi/JitRL/stargazers) |
 | **[Memex(RL): Scaling Long-Horizon LLM Agents via Indexed Experience Memory](https://arxiv.org/abs/2603.04257v1)** | arXiv | 2026 | Indexes past experience so an agent can recover details omitted from a summary. | — |
 | **[MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](https://arxiv.org/abs/2601.03192v2)** | arXiv | 2026 | Uses estimated utility to choose among semantically relevant memories. | [GitHub](https://github.com/MemTensor/MemRL) [![Stars](https://img.shields.io/github/stars/MemTensor/MemRL?style=social&label=Stars)](https://github.com/MemTensor/MemRL/stargazers) |
 | **[Reward Is Enough: LLMs Are In-Context Reinforcement Learners](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7511dfe2e7a1fa45e093cc75389abc2-Abstract-Conference.html)** | ICLR | 2026 | Tests whether language models use in-context rewards to change later choices. | — |
@@ -479,3 +479,11 @@ On 8 December 2026, an author confirmed the English wording and approved the aut
 On 9 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
 
 > Uses verbalized confidence to decide whether a web agent should attempt a question again.
+
+<a name="jitrl-confirmation"></a>
+
+### Author confirmation for JitRL
+
+On 9 December 2026, an author confirmed the revised English wording and approved the author-confirmed mark.
+
+> Uses returns from actions in similar past states to estimate action advantages and adjust the model’s output logits.
