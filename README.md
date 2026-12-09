@@ -125,7 +125,7 @@ Section 3 covers candidate evaluation and selection, revision with feedback, tra
 | **[Agentic Monte Carlo: Simulating Reinforcement Learning for Black-Box Agents](https://proceedings.mlr.press/v306/hwang26i.html)** | ICML | 2026 | Studies sequential sampling for agents accessible through a black-box interface. | — |
 | **[Continuous Improvement and Parallel Autonomous Exploration: An LLM-Agent Framework for Searching Large Solution Spaces](https://arxiv.org/abs/2608.04341v1)** | arXiv | 2026 | Uses parallel agent exploration to search large solution spaces. | — |
 | **[FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration](https://arxiv.org/abs/2603.29557v1)** | arXiv | 2026 | Explores the literature to revise candidate research ideas at test time. | — |
-| **[LLM Inductive Reasoning Through Multi-Agent Enhanced Monte Carlo Tree Search](https://aclanthology.org/2026.findings-acl.1178/)** | Findings of ACL | 2026 | Tests candidate hypotheses in multi-agent tree search for inductive reasoning. | — |
+| **[LLM Inductive Reasoning Through Multi-Agent Enhanced Monte Carlo Tree Search](https://aclanthology.org/2026.findings-acl.1178/)** | Findings of ACL | 2026 | Tests candidate hypotheses in multi-agent tree search for inductive reasoning. [✓ Author-confirmed (EN)](#matsir-confirmation) | — |
 | **[SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling](https://arxiv.org/abs/2604.14820v1)** | arXiv | 2026 | Uses rubric-based process rewards to guide search in long software tasks. | — |
 | **[Table-as-Search: Agentic Information Seeking is Table Completion](https://aclanthology.org/2026.findings-acl.743/)** | Findings of ACL | 2026 | Frames agentic information seeking as filling gaps in a table. | — |
 | **[Test-Time Strategies for More Efficient and Accurate Agentic RAG](https://aclanthology.org/2026.acl-srw.41/)** | ACL (Student Research Workshop) | 2026 | Compares test-time strategies for retrieval-augmented agents. | — |
@@ -231,7 +231,7 @@ Experience matters beyond the current attempt when it changes a later decision. 
 | **[Learn as Individuals, Evolve as a Team: Multi-agent LLMs Adaptation in Embodied Environments](https://arxiv.org/abs/2506.07232v1)** | arXiv | 2025 | Studies how individual agents and teams adapt in embodied environments. | — |
 | **[OPTAGENT: Optimizing Multi-Agent LLM Interactions Through Verbal Reinforcement Learning for Enhanced Reasoning](https://aclanthology.org/2025.findings-ijcnlp.107/)** | IJCNLP-AACL | 2025 | Uses verbal reinforcement to adapt interactions among language model agents. | — |
 | **[Optimizing Test-Time Compute via Meta Reinforcement Finetuning](https://proceedings.mlr.press/v267/qu25g.html)** | ICML | 2025 | Uses meta reinforcement fine-tuning to learn how to spend test-time compute. | — |
-| **[Self-Improving LLM Agents at Test-Time](https://arxiv.org/abs/2510.07841v1)** | arXiv | 2025 | Adapts model weights using examples constructed around a target input. | — |
+| **[TT-SI: Self-Improving LLM Agents with Test-Time Training](https://aclanthology.org/2026.findings-acl.462/)** | Findings of ACL | 2026 | Adapts model weights using examples constructed around a target input. | — |
 | **[Test-Time Adaptation for Online Vision-Language Navigation with Feedback-based Reinforcement Learning](https://proceedings.mlr.press/v267/kim25ad.html)** | ICML | 2025 | Uses feedback during deployment to adapt a vision-language navigation agent. | — |
 
 ---
@@ -275,7 +275,7 @@ Section 5 examines when an agent spends another unit of computation or interacti
 | :--- | :---: | :---: | :--- | :--- |
 | **[MetaAgent-X: Breaking the Ceiling of Automatic Multi-Agent Systems via End-to-End Reinforcement Learning](https://arxiv.org/abs/2605.14212v1)** | arXiv | 2026 | Studies end-to-end RL for constructing multi-agent systems. | — |
 | **[Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts](https://aclanthology.org/2026.acl-long.2156/)** | ACL | 2026 | Updates expert selection from feedback on the selected response. | — |
-| **[SciToolAgent-Evo: An Ontology-Aware Self-Evolving Agent for Open-World Scientific Tool Acquisition](https://arxiv.org/abs/2607.28692v1)** | arXiv | 2026 | Uses interaction outcomes to select tools and maintain a scientific tool catalog. | — |
+| **[SciToolAgent-Evo: An Ontology-Aware Self-Evolving Agent for Open-World Scientific Tool Acquisition](https://arxiv.org/abs/2607.28692v1)** | arXiv | 2026 | Uses interaction outcomes to select tools and maintain a scientific tool catalog. [✓ Author-confirmed (EN)](#scitoolagent-evo-confirmation) | — |
 | **[SpatiO: Adaptive Test-Time Orchestration of Vision-Language Agents for Spatial Reasoning](https://doi.org/10.1007/978-3-032-37718-0_8)** | ECCV | 2026 | Combines specialist judgments for visual spatial reasoning. | — |
 | **[FutureWeaver: Planning Test-Time Compute for Multi-Agent Systems with Modular Collaboration](https://proceedings.colm.cc/paper_files/paper/2026/hash/aed2049f68827943dda5a63b7c4ba0a2-Abstract-Conference.html)** | COLM | 2026 | Plans calls to collaboration modules under a budget. | — |
 | **[Adaptive LLM Routing under Budget Constraints](https://aclanthology.org/2025.findings-emnlp.1301/)** | Findings of EMNLP | 2025 | Selects a model for a request under a spending constraint. | — |
@@ -287,7 +287,7 @@ Section 5 examines when an agent spends another unit of computation or interacti
 
 | Title | Venue | Year | Description | Code |
 | :--- | :---: | :---: | :--- | :--- |
-| **[BrowseConf: Confidence-Guided Test-Time Scaling for Web Agents](https://aclanthology.org/2026.findings-acl.21/)** | Findings of ACL | 2026 | Uses verbalized confidence to decide whether a web agent should attempt a question again. | — |
+| **[BrowseConf: Confidence-Guided Test-Time Scaling for Web Agents](https://aclanthology.org/2026.findings-acl.21/)** | Findings of ACL | 2026 | Uses verbalized confidence to decide whether a web agent should attempt a question again. [✓ Author-confirmed (EN)](#browseconf-confirmation) | — |
 
 ---
 
@@ -455,3 +455,27 @@ Broader perspectives on reasoning, reinforcement learning, and test-time scaling
 On 8 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
 
 > Tracks token and tool-call budgets when choosing whether to search further or commit.
+
+<a name="matsir-confirmation"></a>
+
+### Author confirmation for MATSIR
+
+On 8 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
+
+> Tests candidate hypotheses in multi-agent tree search for inductive reasoning.
+
+<a name="scitoolagent-evo-confirmation"></a>
+
+### Author confirmation for SciToolAgent-Evo
+
+On 8 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
+
+> Uses interaction outcomes to select tools and maintain a scientific tool catalog.
+
+<a name="browseconf-confirmation"></a>
+
+### Author confirmation for BrowseConf
+
+On 9 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
+
+> Uses verbalized confidence to decide whether a web agent should attempt a question again.

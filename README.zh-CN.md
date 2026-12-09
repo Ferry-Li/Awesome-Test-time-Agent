@@ -125,7 +125,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 | **[Agentic Monte Carlo: Simulating Reinforcement Learning for Black-Box Agents](https://proceedings.mlr.press/v306/hwang26i.html)** | ICML | 2026 | 研究仅能通过黑盒接口调用的智能体如何分配采样。 | — |
 | **[Continuous Improvement and Parallel Autonomous Exploration: An LLM-Agent Framework for Searching Large Solution Spaces](https://arxiv.org/abs/2608.04341v1)** | arXiv | 2026 | 用多个智能体并行探索较大的解空间。 | — |
 | **[FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration](https://arxiv.org/abs/2603.29557v1)** | arXiv | 2026 | 通过文献探索在测试时修订候选科研想法。 | — |
-| **[LLM Inductive Reasoning Through Multi-Agent Enhanced Monte Carlo Tree Search](https://aclanthology.org/2026.findings-acl.1178/)** | Findings of ACL | 2026 | 在面向归纳推理的多智能体树搜索中检验候选假设。 | — |
+| **[LLM Inductive Reasoning Through Multi-Agent Enhanced Monte Carlo Tree Search](https://aclanthology.org/2026.findings-acl.1178/)** | Findings of ACL | 2026 | 在面向归纳推理的多智能体树搜索中检验候选假设。 [✓ 作者已确认（英文）](README.md#matsir-confirmation) | — |
 | **[SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling](https://arxiv.org/abs/2604.14820v1)** | arXiv | 2026 | 用基于准则的过程奖励指导长程软件任务中的搜索。 | — |
 | **[Table-as-Search: Agentic Information Seeking is Table Completion](https://aclanthology.org/2026.findings-acl.743/)** | Findings of ACL | 2026 | 将智能体的信息搜索表述为表格补全。 | — |
 | **[Test-Time Strategies for More Efficient and Accurate Agentic RAG](https://aclanthology.org/2026.acl-srw.41/)** | ACL (Student Research Workshop) | 2026 | 比较检索增强智能体在测试阶段的求解策略。 | — |
@@ -231,7 +231,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 | **[Learn as Individuals, Evolve as a Team: Multi-agent LLMs Adaptation in Embodied Environments](https://arxiv.org/abs/2506.07232v1)** | arXiv | 2025 | 研究具身环境中的个体适应与团队适应。 | — |
 | **[OPTAGENT: Optimizing Multi-Agent LLM Interactions Through Verbal Reinforcement Learning for Enhanced Reasoning](https://aclanthology.org/2025.findings-ijcnlp.107/)** | IJCNLP-AACL | 2025 | 通过语言反馈调整多个模型智能体之间的交互。 | — |
 | **[Optimizing Test-Time Compute via Meta Reinforcement Finetuning](https://proceedings.mlr.press/v267/qu25g.html)** | ICML | 2025 | 通过元强化微调学习分配测试时计算。 | — |
-| **[Self-Improving LLM Agents at Test-Time](https://arxiv.org/abs/2510.07841v1)** | arXiv | 2025 | 利用围绕目标输入构建的样例调整模型权重。 | — |
+| **[TT-SI: Self-Improving LLM Agents with Test-Time Training](https://aclanthology.org/2026.findings-acl.462/)** | Findings of ACL | 2026 | 利用围绕目标输入构建的样例调整模型权重。 | — |
 | **[Test-Time Adaptation for Online Vision-Language Navigation with Feedback-based Reinforcement Learning](https://proceedings.mlr.press/v267/kim25ad.html)** | ICML | 2025 | 利用部署阶段的反馈调整视觉语言导航智能体。 | — |
 
 ---
@@ -275,7 +275,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 | :--- | :---: | :---: | :--- | :--- |
 | **[MetaAgent-X: Breaking the Ceiling of Automatic Multi-Agent Systems via End-to-End Reinforcement Learning](https://arxiv.org/abs/2605.14212v1)** | arXiv | 2026 | 研究如何用端到端强化学习构建多智能体系统。 | — |
 | **[Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts](https://aclanthology.org/2026.acl-long.2156/)** | ACL | 2026 | 依据已选专家的响应反馈调整后续专家选择。 | — |
-| **[SciToolAgent-Evo: An Ontology-Aware Self-Evolving Agent for Open-World Scientific Tool Acquisition](https://arxiv.org/abs/2607.28692v1)** | arXiv | 2026 | 根据交互结果选择工具并维护科研工具目录。 | — |
+| **[SciToolAgent-Evo: An Ontology-Aware Self-Evolving Agent for Open-World Scientific Tool Acquisition](https://arxiv.org/abs/2607.28692v1)** | arXiv | 2026 | 根据交互结果选择工具并维护科研工具目录。 [✓ 作者已确认（英文）](README.md#scitoolagent-evo-confirmation) | — |
 | **[SpatiO: Adaptive Test-Time Orchestration of Vision-Language Agents for Spatial Reasoning](https://doi.org/10.1007/978-3-032-37718-0_8)** | ECCV | 2026 | 在视觉空间推理中组合不同专家的判断。 | — |
 | **[FutureWeaver: Planning Test-Time Compute for Multi-Agent Systems with Modular Collaboration](https://proceedings.colm.cc/paper_files/paper/2026/hash/aed2049f68827943dda5a63b7c4ba0a2-Abstract-Conference.html)** | COLM | 2026 | 在预算限制下规划协作模块的调用。 | — |
 | **[Adaptive LLM Routing under Budget Constraints](https://aclanthology.org/2025.findings-emnlp.1301/)** | Findings of EMNLP | 2025 | 在预算约束下为请求选择模型。 | — |
@@ -287,7 +287,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 
 | 论文 | 来源 | 年份 | 简介 | 代码 |
 | :--- | :---: | :---: | :--- | :--- |
-| **[BrowseConf: Confidence-Guided Test-Time Scaling for Web Agents](https://aclanthology.org/2026.findings-acl.21/)** | Findings of ACL | 2026 | 根据模型报告的置信度决定网页智能体是否重试。 | — |
+| **[BrowseConf: Confidence-Guided Test-Time Scaling for Web Agents](https://aclanthology.org/2026.findings-acl.21/)** | Findings of ACL | 2026 | 根据模型报告的置信度决定网页智能体是否重试。 [✓ 作者已确认（英文）](README.md#browseconf-confirmation) | — |
 
 ---
 
