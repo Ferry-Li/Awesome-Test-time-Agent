@@ -151,7 +151,7 @@ Section 3 covers candidate evaluation and selection, revision with feedback, tra
 | **[Fact-Augmented Lookahead Planning for LLM Agents](https://proceedings.mlr.press/v300/holt26a.html)** | AISTATS | 2026 | Uses facts from prior episodes to simulate candidate action sequences. | — |
 | **[GATS: Graph-Augmented Tree Search with Layered World Models for Efficient Agent Planning](https://arxiv.org/abs/2607.08894v1)** | arXiv | 2026 | Combines symbolic transitions, logged statistics, and model predictions in planning. | — |
 | **[Twin: Playing an Unknown Game with a Test-Time Digital Twin](https://arxiv.org/abs/2608.14490v1)** | arXiv | 2026 | Repairs a predictive model when an observed transition contradicts it. | [GitHub](https://github.com/Alexyskoutnev/TWIN-ARC-AGI-3) [![Stars](https://img.shields.io/github/stars/Alexyskoutnev/TWIN-ARC-AGI-3?style=social&label=Stars)](https://github.com/Alexyskoutnev/TWIN-ARC-AGI-3/stargazers) |
-| **[Test-Time Adaptation for LLM Agents via Environment Interaction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/41f3347f8f47c17bbadaed584e68d8bd-Abstract-Conference.html)** | ICLR | 2026 | Uses interaction with the target environment to adapt predictions about its behavior. | — |
+| **[Test-Time Adaptation for LLM Agents via Environment Interaction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/41f3347f8f47c17bbadaed584e68d8bd-Abstract-Conference.html)** | ICLR | 2026 | Uses interaction with the target environment to adapt predictions about its behavior. [✓ Author-confirmed (EN)](#gtta-confirmation) | [GitHub](https://github.com/r2llab/GTTA) |
 | **[Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks](https://proceedings.mlr.press/v267/erdogan25a.html)** | ICML | 2025 | Separates plan generation from action execution on long-horizon tasks. | — |
 | **[World Model Implanting for Test-time Adaptation of Embodied Agents](https://proceedings.mlr.press/v267/yoo25a.html)** | ICML | 2025 | Retrieves and combines world models learned in earlier domains. | — |
 | **[Reasoning with Language Model is Planning with World Model](https://doi.org/10.18653/v1/2023.emnlp-main.507)** | EMNLP | 2023 | Uses a language model to predict future reasoning states during planning. | — |
@@ -487,3 +487,11 @@ On 9 December 2026, an author confirmed the English wording and approved the aut
 On 9 December 2026, an author confirmed the revised English wording and approved the author-confirmed mark.
 
 > Uses returns from actions in similar past states to estimate action advantages and adjust the model’s output logits.
+
+<a name="gtta-confirmation"></a>
+
+### Author confirmation for GTTA
+
+On 10 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
+
+> Uses interaction with the target environment to adapt predictions about its behavior.
