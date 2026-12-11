@@ -86,7 +86,7 @@ Section 3 covers candidate evaluation and selection, revision with feedback, tra
 | **[Agentic Reward Modeling: Verifying GUI Agent via Progressive Trajectory-Grounded Interaction](https://arxiv.org/abs/2602.00575v2)** | arXiv | 2026 | Probes a GUI to check behavior against the observed trajectory. | — |
 | **[Agentic Rubrics as Contextual Verifiers for SWE Agents](https://aclanthology.org/2026.acl-long.697/)** | ACL | 2026 | Derives repository-specific criteria for evaluating candidate patches. | — |
 | **[Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling](https://arxiv.org/abs/2610.18583v1)** | arXiv | 2026 | Compares the confidence of reasoning paths that support different answers and adjusts the vote scores before selection. | — |
-| **[AgentV-RL: Scaling Reward Modeling with Agentic Verifier](https://aclanthology.org/2026.findings-acl.1156/)** | Findings of ACL | 2026 | Uses an agentic verifier to obtain evidence for reward judgments. | — |
+| **[AgentV-RL: Scaling Reward Modeling with Agentic Verifier](https://aclanthology.org/2026.findings-acl.1156/)** | Findings of ACL | 2026 | Uses complementary forward and backward verification to gather evidence for judging candidate solutions. [✓ Author-confirmed (EN)](#agentv-rl-confirmation) | [GitHub](https://github.com/JiazhengZhang/AgentV-RL) |
 | **[KV-PRM: Efficient Process Reward Modeling via KV-Cache Transfer for Multi-Agent Test-Time Scaling](https://arxiv.org/abs/2607.09153v2)** | arXiv | 2026 | Transfers KV caches to reduce the cost of process reward scoring. | — |
 | **[LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391v2)** | arXiv | 2026 | Splits criteria into individual checks and combines repeated judgments. | — |
 | **[ToolPRM: Fine-Grained Inference Scaling of Structured Outputs for Function Calling](https://aclanthology.org/2026.acl-long.855/)** | ACL | 2026 | Scores the structure and arguments of candidate tool calls. | — |
@@ -495,3 +495,11 @@ On 9 December 2026, an author confirmed the revised English wording and approved
 On 10 December 2026, an author confirmed the English wording and approved the author-confirmed mark.
 
 > Uses interaction with the target environment to adapt predictions about its behavior.
+
+<a name="agentv-rl-confirmation"></a>
+
+### Author confirmation for AgentV-RL
+
+On 10 December 2026, an author confirmed the proposed English clarification about the complementary verification directions and approved the author-confirmed mark.
+
+> Uses complementary forward and backward verification to gather evidence for judging candidate solutions.

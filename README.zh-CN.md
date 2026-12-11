@@ -86,7 +86,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 | **[Agentic Reward Modeling: Verifying GUI Agent via Progressive Trajectory-Grounded Interaction](https://arxiv.org/abs/2602.00575v2)** | arXiv | 2026 | 结合轨迹和界面探查结果核验智能体行为。 | — |
 | **[Agentic Rubrics as Contextual Verifiers for SWE Agents](https://aclanthology.org/2026.acl-long.697/)** | ACL | 2026 | 根据仓库信息建立评价准则，检查候选补丁。 | — |
 | **[Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling](https://arxiv.org/abs/2610.18583v1)** | arXiv | 2026 | 成对比较支持不同答案的推理路径的置信度，调整投票分数后再选择答案。 | — |
-| **[AgentV-RL: Scaling Reward Modeling with Agentic Verifier](https://aclanthology.org/2026.findings-acl.1156/)** | Findings of ACL | 2026 | 让验证器主动获取奖励判断所需的证据。 | — |
+| **[AgentV-RL: Scaling Reward Modeling with Agentic Verifier](https://aclanthology.org/2026.findings-acl.1156/)** | Findings of ACL | 2026 | 用互补的正向和反向验证收集证据，判断候选解答是否正确。 [✓ 作者已确认（英文）](README.md#agentv-rl-confirmation) | [GitHub](https://github.com/JiazhengZhang/AgentV-RL) |
 | **[KV-PRM: Efficient Process Reward Modeling via KV-Cache Transfer for Multi-Agent Test-Time Scaling](https://arxiv.org/abs/2607.09153v2)** | arXiv | 2026 | 通过迁移 KV 缓存降低过程奖励评分开销。 | — |
 | **[LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391v2)** | arXiv | 2026 | 拆分评估准则并汇总多次判断。 | — |
 | **[ToolPRM: Fine-Grained Inference Scaling of Structured Outputs for Function Calling](https://aclanthology.org/2026.acl-long.855/)** | ACL | 2026 | 评估候选工具调用的结构与参数。 | — |
