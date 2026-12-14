@@ -193,7 +193,7 @@ Experience matters beyond the current attempt when it changes a later decision. 
 | **[Beyond Numeric Rewards: In-Context Dueling Bandits with LLM Agents](https://aclanthology.org/2025.findings-acl.519/)** | Findings of ACL | 2025 | Studies preference feedback in in-context dueling-bandit tasks. | — |
 | **[In-Context Reinforcement Learning with Retrieval-Augmented Generation for Text-to-SQL](https://aclanthology.org/2025.coling-main.692/)** | COLING | 2025 | Combines retrieval and in-context reinforcement learning for text-to-SQL. | — |
 | **[Memento: Fine-tuning LLM Agents without Fine-tuning LLMs](https://arxiv.org/abs/2508.16153v2)** | arXiv | 2025 | Retrieves cases for the planner using similarity or a learned Q-function. | [GitHub](https://github.com/Memento-Teams/Memento) [![Stars](https://img.shields.io/github/stars/Memento-Teams/Memento?style=social&label=Stars)](https://github.com/Memento-Teams/Memento/stargazers) |
-| **[Large Language Models Are Semi-Parametric Reinforcement Learning Agents](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6b22ac37beb5da61efd4882082c9ecd-Abstract-Conference.html)** | NeurIPS | 2023 | Studies language models that combine learned policies with retrieved experience. | — |
+| **[Large Language Models Are Semi-Parametric Reinforcement Learning Agents](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6b22ac37beb5da61efd4882082c9ecd-Abstract-Conference.html)** | NeurIPS | 2023 | Retrieves experience and uses stored action-value estimates to show the model which actions to favor or avoid. | [GitHub](https://github.com/OpenDFM/Rememberer) |
 
 <a name="skills"></a>
 
