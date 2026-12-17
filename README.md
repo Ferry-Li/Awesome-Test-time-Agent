@@ -112,7 +112,7 @@ Section 3 covers candidate evaluation and selection, revision with feedback, tra
 | **[Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0e87f947391341256517bdc5d206e539-Abstract-Conference.html)** | NeurIPS | 2025 | Grounds natural-language critiques in learned value estimates to guide revision. | — |
 | **[S2R: Teaching LLMs to Self-verify and Self-correct via Reinforcement Learning](https://aclanthology.org/2025.acl-long.1104/)** | ACL | 2025 | Trains language models to verify and correct their own answers. | — |
 | **[Two Heads Are Better Than One: Dual-Model Verbal Reflection at Inference-Time](https://aclanthology.org/2025.emnlp-main.155/)** | EMNLP | 2025 | Uses two models for verbal reflection at inference time. | — |
-| **[When Agents go Astray: Course-Correcting SWE Agents with PRMs](https://arxiv.org/abs/2509.02360v2)** | arXiv | 2025 | Detects unproductive steps in software repair trajectories to redirect exploration. | — |
+| **[When Agents go Astray: Course-Correcting SWE Agents with PRMs](https://arxiv.org/abs/2509.02360v2)** | arXiv | 2025 | Detects unproductive steps in software repair trajectories to redirect exploration. [✓ Author-confirmed (EN)](#swe-prm-confirmation) | — |
 | **[Reflexion: language agents with verbal reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html)** | NeurIPS | 2023 | Turns an unsuccessful attempt into a verbal reflection that can guide a retry. | [GitHub](https://github.com/noahshinn/reflexion) [![Stars](https://img.shields.io/github/stars/noahshinn/reflexion?style=social&label=Stars)](https://github.com/noahshinn/reflexion/stargazers) |
 
 <a name="search"></a>
@@ -503,3 +503,11 @@ On 10 December 2026, an author confirmed the English wording and approved the au
 On 10 December 2026, an author confirmed the proposed English clarification about the complementary verification directions and approved the author-confirmed mark.
 
 > Uses complementary forward and backward verification to gather evidence for judging candidate solutions.
+
+<a name="swe-prm-confirmation"></a>
+
+### Author confirmation for SWE-PRM
+
+On 16 December 2026, an author confirmed the existing English wording and approved the author-confirmed mark.
+
+> Detects unproductive steps in software repair trajectories to redirect exploration.

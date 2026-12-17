@@ -112,7 +112,7 @@ Feiran Li, Qianqian Xu, Shilong Bao, Zhiyong Yang, Xiaochun Cao, Qingming Huang.
 | **[Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0e87f947391341256517bdc5d206e539-Abstract-Conference.html)** | NeurIPS | 2025 | 根据学习到的价值估计形成文字反馈，指导修订。 | — |
 | **[S2R: Teaching LLMs to Self-verify and Self-correct via Reinforcement Learning](https://aclanthology.org/2025.acl-long.1104/)** | ACL | 2025 | 通过强化学习训练模型检查并修正自己的答案。 | — |
 | **[Two Heads Are Better Than One: Dual-Model Verbal Reflection at Inference-Time](https://aclanthology.org/2025.emnlp-main.155/)** | EMNLP | 2025 | 在推理阶段用两个模型进行语言反思。 | — |
-| **[When Agents go Astray: Course-Correcting SWE Agents with PRMs](https://arxiv.org/abs/2509.02360v2)** | arXiv | 2025 | 识别软件修复轨迹中的无效步骤以调整探索方向。 | — |
+| **[When Agents go Astray: Course-Correcting SWE Agents with PRMs](https://arxiv.org/abs/2509.02360v2)** | arXiv | 2025 | 识别软件修复轨迹中的无效步骤以调整探索方向。 [✓ 作者已确认（英文）](README.md#swe-prm-confirmation) | — |
 | **[Reflexion: language agents with verbal reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html)** | NeurIPS | 2023 | 将失败经验写成反思，用于指导下一次尝试。 | [GitHub](https://github.com/noahshinn/reflexion) [![Stars](https://img.shields.io/github/stars/noahshinn/reflexion?style=social&label=Stars)](https://github.com/noahshinn/reflexion/stargazers) |
 
 <a name="search"></a>
